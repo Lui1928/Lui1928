@@ -15,5 +15,5 @@ C# Developer specializing in **.NET Backend** and **Unity Game Development**. I 
 - **Tools:** Git, Postman, Visual Studio
 
 ### 📫 Connect with me:
-- **LinkedIn:** [LinkedIn Profil Linkini Buraya Yapıştır]
+- **LinkedIn:**https://www.linkedin.com/in/berkaygztk1928/
 - **Email:** berkaygztk1928@gmail.com
